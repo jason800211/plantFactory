@@ -1,0 +1,9 @@
+{
+  "name": "plant-factory",
+  "version": "1.0.0",
+  "description": "Plant Factory 靜態網頁 - 可部署至 Cloudflare Pages",
+  "scripts": {
+    "serve": "npx serve public",
+    "deploy": "npx wrangler pages deploy public"
+  }
+}

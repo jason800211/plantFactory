@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>綠源植物工廠 | 科技種植，純淨生活</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700;900&family=Inter:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <svg class="logo-mark" width="28" height="28" viewBox="0 0 28 28" fill="none">
+          <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M14 6 C14 6 8 10 8 16 C8 19.3 10.7 22 14 22 C17.3 22 20 19.3 20 16 C20 10 14 6 14 6Z" fill="currentColor" opacity=".25"/>
+          <path d="M14 8 L14 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M14 13 C11 11 9 13 9 15" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+          <path d="M14 16 C17 14 19 16 19 18" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/>
+        </svg>
+        <span class="logo-text">綠源植物工廠</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">主頁</a></li>
+        <li><a href="#about">我們是誰</a></li>
+        <li><a href="#sprouts">什麼是芽苗菜</a></li>
+        <li class="nav-dropdown">
+          <a href="#products">六種芽苗菜 ▾</a>
+          <ul class="dropdown-menu">
+            <li><a href="#broccoli">青花菜</a></li>
+            <li><a href="#radish">蘿蔔嬰</a></li>
+            <li><a href="#cabbage">紫甘藍</a></li>
+            <li><a href="#chicory">菊苣</a></li>
+            <li><a href="#redlettuce">紅皺葉</a></li>
+            <li><a href="#spinach">菠菜</a></li>
+          </ul>
+        </li>
+        <li><a href="#diy">自己動手作</a></li>
+        <li><a href="#consulting">栽培技術指導諮詢</a></li>
+        <li><a href="#contact">連絡我們</a></li>
+        <li><a href="#research">研究文獻</a></li>
+        <li><a href="#gallery" class="nav-cta">成果照片</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="選單">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ HERO ═══════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-inner container">
+      <div class="hero-content">
+        <p class="hero-eyebrow">Plant Factory · Est. 2020</p>
+        <h1 class="hero-title">
+          從種子<br>到餐桌<br>
+          <em>全程科技守護</em>
+        </h1>
+        <p class="hero-desc">
+          採用最先進的垂直農場技術，在無農藥、無重金屬的
+          純淨環境中培育富含生命力的芽苗菜。
+        </p>
+        <div class="hero-actions">
+          <a href="#products" class="btn btn-primary">探索產品</a>
+          <a href="#about" class="btn btn-ghost">了解理念 →</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><span class="stat-n">99.9%</span><span class="stat-l">無農藥純淨</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span class="stat-n">7天</span><span class="stat-l">鮮採出貨</span></div>
+          <div class="stat-div"></div>
+          <div class="stat"><span class="stat-n">6種</span><span class="stat-l">明星芽苗菜</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <div class="botanical">
+          <!-- Canvas: organic vein wireframe lettuce (see js/main.js) -->
+          <canvas id="heroLettuceCanvas" class="hero-canvas" aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </a>
+  </section>
+
+  <!-- ═══════════════════════════ SCIENCE ICONS ═══════════════════════════ -->
+  <section class="icons-strip">
+    <div class="container">
+      <div class="icons-row">
+        <div class="sci-icon reveal">
+          <div class="sci-icon-mark">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M20 6V34M6 20H34" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="20" cy="20" r="4" fill="currentColor" opacity=".3"/></svg>
+          </div>
+          <span>抗氧化</span>
+        </div>
+        <div class="sci-icon reveal">
+          <div class="sci-icon-mark">
+            <svg viewBox="0 0 40 40" fill="none"><polygon points="20,4 35,12 35,28 20,36 5,28 5,12" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity=".08"/><circle cx="20" cy="20" r="5" fill="currentColor" opacity=".4"/></svg>
+          </div>
+          <span>維生素</span>
+        </div>
+        <div class="sci-icon reveal">
+          <div class="sci-icon-mark">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="15" y="5" width="10" height="30" rx="5" stroke="currentColor" stroke-width="1.5"/><rect x="5" y="15" width="30" height="10" rx="5" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity=".1"/></svg>
+          </div>
+          <span>礦物質</span>
+        </div>
+        <div class="sci-icon reveal">
+          <div class="sci-icon-mark">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 8 C13 8 8 13 8 20 C8 27 13 32 20 32 C27 32 32 27 32 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M26 8 L32 14 M32 8 L26 14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="20" cy="20" r="4" fill="currentColor" opacity=".3"/></svg>
+          </div>
+          <span>蘿蔔硫素</span>
+        </div>
+        <div class="sci-icon reveal">
+          <div class="sci-icon-mark">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 32 C20 32 8 25 8 17 C8 12.6 11.6 9 16 9 C18.1 9 20 10 20 10 C20 10 21.9 9 24 9 C28.4 9 32 12.6 32 17 C32 25 20 32 20 32Z" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity=".1"/></svg>
+          </div>
+          <span>護心血管</span>
+        </div>
+        <div class="sci-icon reveal">
+          <div class="sci-icon-mark">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="1.5" fill="currentColor" fill-opacity=".08"/><circle cx="20" cy="20" r="6" stroke="currentColor" stroke-width="1.2"/><circle cx="20" cy="20" r="2" fill="currentColor"/></svg>
+          </div>
+          <span>免疫防禦</span>
+        </div>
+        <div class="sci-icon reveal">
+          <div class="sci-icon-mark">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M8 32 L20 8 L32 32" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 24 H28" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/><circle cx="20" cy="19" r="3" fill="currentColor" opacity=".3"/></svg>
+          </div>
+          <span>神經保護</span>
+        </div>
+        <div class="sci-icon reveal">
+          <div class="sci-icon-mark">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M10 20 Q15 10 20 20 Q25 30 30 20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" fill="none"/><circle cx="10" cy="20" r="2.5" fill="currentColor" opacity=".5"/><circle cx="30" cy="20" r="2.5" fill="currentColor" opacity=".5"/></svg>
+          </div>
+          <span>Omega-3</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-layout">
+        <div class="about-left reveal">
+          <span class="section-tag">核心靈魂</span>
+          <h2 class="about-title">科技與自然<br>不是對立，<br>而是共生。</h2>
+          <div class="about-line"></div>
+          <p class="about-lead">我們相信，最好的農業是讓科技服務自然，而非取代自然。每一顆芽苗，都是人類智慧與土地生命力共同孕育的結晶。</p>
+        </div>
+        <div class="about-right">
+          <div class="value-item reveal">
+            <div class="vi-num">01</div>
+            <div class="vi-body">
+              <div class="vi-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3>精準科學</h3>
+                <p>AI 智慧系統 24 小時監控溫濕度、CO₂ 與光照，確保每批品質如一，差異率不超過 0.3%。</p>
+              </div>
+            </div>
+          </div>
+          <div class="value-item reveal">
+            <div class="vi-num">02</div>
+            <div class="vi-body">
+              <div class="vi-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 2 C12 2 5 7 5 14 C5 17.9 8.1 21 12 21 C15.9 21 19 17.9 19 14 C19 7 12 2 12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M12 4 L12 21" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
+              </div>
+              <div>
+                <h3>純淨無毒</h3>
+                <p>完全不使用農藥、化學肥料，採用通過認證的礦泉水灌溉，SGS 第三方逐批檢驗。</p>
+              </div>
+            </div>
+          </div>
+          <div class="value-item reveal">
+            <div class="vi-num">03</div>
+            <div class="vi-body">
+              <div class="vi-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M21 12 A9 9 0 1 1 12 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M21 3 L12 12 L9 9" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3>永續循環</h3>
+                <p>密閉循環水系統，用水量僅傳統農業的 5%。碳足跡比傳統蔬菜低 72%，守護地球下一代。</p>
+              </div>
+            </div>
+          </div>
+          <div class="value-item reveal">
+            <div class="vi-num">04</div>
+            <div class="vi-body">
+              <div class="vi-icon-wrap">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 2 L14.5 9H22L16 13.5L18.5 20.5L12 16L5.5 20.5L8 13.5L2 9H9.5Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
+              </div>
+              <div>
+                <h3>科學實證</h3>
+                <p>與台灣大學、成功大學農業科學系合作研究，每項健康主張皆有同儕審閱論文支持。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PRODUCTS ═══════════════════════════ -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">六種芽苗菜</span>
+        <h2>精選芽苗菜</h2>
+        <p>每一款都經嚴格品質把關，從播種到出貨全程數位可追溯。<br>
+        <em style="font-style:normal;font-size:.85em;color:var(--text-muted)">— 懸停卡片查看詳情，點擊進入完整介紹頁 —</em></p>
+      </div>
+      <div class="products-grid">
+
+        <!-- 1. 青花椰苗 -->
+        <div class="product-card reveal" data-product="broccoli">
+          <div class="pc-preview">
+            <div class="pc-preview-inner">
+              <div class="pc-emoji">🥦</div>
+              <div class="pc-preview-info">
+                <p class="pc-preview-label">Sulforaphane Content</p>
+                <p class="pc-preview-value">50× vs 成熟花椰菜</p>
+                <p class="pc-preview-key">抗癌 · 排毒 · 護腦</p>
+              </div>
+            </div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-img" style="--c1:#1a4a2e;--c2:#2d7a4f"><span>🥦</span></div>
+            <div class="pc-info">
+              <div class="pc-badges"><span class="badge hot">熱銷 No.1</span><span class="badge">明星商品</span></div>
+              <h3>青花椰苗</h3>
+              <p class="pc-en">Broccoli Sprouts</p>
+              <p class="pc-desc">最受研究肯定的超級芽苗菜，富含蘿蔔硫素，抗癌活性為成熟花椰菜的 50 倍。</p>
+              <div class="pc-tags"><span>抗氧化</span><span>抗癌</span><span>排毒</span><span>護腦</span></div>
+              <div class="pc-foot">
+                <span class="pc-price">NT$280</span>
+                <button class="pc-detail-btn" data-product="broccoli">查看詳情</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. 向日葵芽 -->
+        <div class="product-card reveal" data-product="sunflower">
+          <div class="pc-preview">
+            <div class="pc-preview-inner">
+              <div class="pc-emoji">🌻</div>
+              <div class="pc-preview-info">
+                <p class="pc-preview-label">Vitamin E 含量</p>
+                <p class="pc-preview-value">每 100g 含 35mg</p>
+                <p class="pc-preview-key">高蛋白 · 維生素E · 葉酸</p>
+              </div>
+            </div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-img" style="--c1:#7a4a00;--c2:#c88020"><span>🌻</span></div>
+            <div class="pc-info">
+              <div class="pc-badges"><span class="badge new">新品</span></div>
+              <h3>向日葵芽</h3>
+              <p class="pc-en">Sunflower Sprouts</p>
+              <p class="pc-desc">口感清脆爽口，富含維生素 E 與完整胺基酸，是沙拉、三明治的百搭健康配角。</p>
+              <div class="pc-tags"><span>維生素E</span><span>葉酸</span><span>高蛋白</span></div>
+              <div class="pc-foot">
+                <span class="pc-price">NT$240</span>
+                <button class="pc-detail-btn" data-product="sunflower">查看詳情</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. 蕎麥芽 -->
+        <div class="product-card reveal" data-product="buckwheat">
+          <div class="pc-preview">
+            <div class="pc-preview-inner">
+              <div class="pc-emoji">🌿</div>
+              <div class="pc-preview-info">
+                <p class="pc-preview-label">Rutin 蘆丁含量</p>
+                <p class="pc-preview-value">高達 1.7% 乾重</p>
+                <p class="pc-preview-key">護心 · 降血壓 · 抗炎</p>
+              </div>
+            </div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-img" style="--c1:#2a4a1a;--c2:#5a8a3a"><span>🌿</span></div>
+            <div class="pc-info">
+              <div class="pc-badges"></div>
+              <h3>蕎麥芽</h3>
+              <p class="pc-en">Buckwheat Sprouts</p>
+              <p class="pc-desc">富含蘆丁（芸香素），有助血管彈性與血壓調節，是現代人護心的天然良方。</p>
+              <div class="pc-tags"><span>護心</span><span>降血壓</span><span>蘆丁</span></div>
+              <div class="pc-foot">
+                <span class="pc-price">NT$260</span>
+                <button class="pc-detail-btn" data-product="buckwheat">查看詳情</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4. 豌豆苗 -->
+        <div class="product-card reveal" data-product="pea">
+          <div class="pc-preview">
+            <div class="pc-preview-inner">
+              <div class="pc-emoji">🫛</div>
+              <div class="pc-preview-info">
+                <p class="pc-preview-label">Vitamin C 含量</p>
+                <p class="pc-preview-value">每 100g 含 65mg</p>
+                <p class="pc-preview-key">百搭 · 甜嫩 · 全家適用</p>
+              </div>
+            </div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-img" style="--c1:#1a4a30;--c2:#4a9a60"><span>🫛</span></div>
+            <div class="pc-info">
+              <div class="pc-badges"></div>
+              <h3>豌豆苗</h3>
+              <p class="pc-en">Pea Shoots</p>
+              <p class="pc-desc">口感柔嫩甜脆，富含維生素 C、β-胡蘿蔔素，料理百搭，是全家人的健康日常蔬菜。</p>
+              <div class="pc-tags"><span>維生素C</span><span>β-胡蘿蔔素</span><span>百搭</span></div>
+              <div class="pc-foot">
+                <span class="pc-price">NT$220</span>
+                <button class="pc-detail-btn" data-product="pea">查看詳情</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 5. 蘿蔔嬰 -->
+        <div class="product-card reveal" data-product="radish">
+          <div class="pc-preview">
+            <div class="pc-preview-inner">
+              <div class="pc-emoji">🌱</div>
+              <div class="pc-preview-info">
+                <p class="pc-preview-label">辛辣活性成份</p>
+                <p class="pc-preview-value">異硫氰酸鹽 高濃度</p>
+                <p class="pc-preview-key">排毒 · 殺菌 · 刺激代謝</p>
+              </div>
+            </div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-img" style="--c1:#5a1a1a;--c2:#c04040"><span>🌱</span></div>
+            <div class="pc-info">
+              <div class="pc-badges"></div>
+              <h3>蘿蔔嬰</h3>
+              <p class="pc-en">Radish Sprouts</p>
+              <p class="pc-desc">帶有輕微辛辣風味，富含異硫氰酸鹽，天然抑菌、促進代謝，是料理的亮眼點綴。</p>
+              <div class="pc-tags"><span>排毒</span><span>抑菌</span><span>促代謝</span></div>
+              <div class="pc-foot">
+                <span class="pc-price">NT$230</span>
+                <button class="pc-detail-btn" data-product="radish">查看詳情</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 6. 亞麻芽 -->
+        <div class="product-card reveal" data-product="flax">
+          <div class="pc-preview">
+            <div class="pc-preview-inner">
+              <div class="pc-emoji">🌾</div>
+              <div class="pc-preview-info">
+                <p class="pc-preview-label">Omega-3 ALA 含量</p>
+                <p class="pc-preview-value">每 100g 含 2.8g</p>
+                <p class="pc-preview-key">護腦 · 護心 · 抗炎</p>
+              </div>
+            </div>
+          </div>
+          <div class="pc-body">
+            <div class="pc-img" style="--c1:#4a3a1a;--c2:#8a6a2a"><span>🌾</span></div>
+            <div class="pc-info">
+              <div class="pc-badges"></div>
+              <h3>亞麻芽</h3>
+              <p class="pc-en">Flax Sprouts</p>
+              <p class="pc-desc">植物性 Omega-3（ALA）最豐富的芽苗菜之一，同時富含木酚素，具有荷爾蒙平衡效果。</p>
+              <div class="pc-tags"><span>Omega-3</span><span>木酚素</span><span>護腦</span></div>
+              <div class="pc-foot">
+                <span class="pc-price">NT$270</span>
+                <button class="pc-detail-btn" data-product="flax">查看詳情</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ PRODUCT DETAIL ═══════════════════════════ -->
+  <section class="product-detail" id="productDetail" style="display:none">
+    <div class="pd-header">
+      <div class="container">
+        <div class="pd-head-content">
+          <button class="pd-close" id="pdClose">← 返回列表</button>
+          <div class="pd-title-block">
+            <span class="pd-emoji" id="pdEmoji">🥦</span>
+            <div>
+              <h2 class="pd-name" id="pdName">青花椰苗</h2>
+              <p class="pd-en" id="pdEn">Broccoli Sprouts</p>
+            </div>
+          </div>
+        </div>
+        <nav class="pd-tabs" id="pdTabs">
+          <button class="pd-tab active" data-tab="soul">核心靈魂</button>
+          <button class="pd-tab" data-tab="nutrition">營養成份</button>
+          <button class="pd-tab" data-tab="recipe">食譜建議</button>
+          <button class="pd-tab" data-tab="shop">立即購買</button>
+          <button class="pd-tab" data-tab="tech">種植技術</button>
+          <button class="pd-tab" data-tab="env">環境控制</button>
+          <button class="pd-tab" data-tab="research">研究文獻</button>
+          <button class="pd-tab" data-tab="social">社群精選</button>
+        </nav>
+      </div>
+    </div>
+
+    <div class="pd-body container">
+
+      <!-- 1. 核心靈魂 -->
+      <div class="pd-panel active" data-panel="soul">
+        <div class="pd-editorial">
+          <div class="pd-editorial-lead">
+            <span class="section-tag">核心靈魂</span>
+            <h3 id="soul-title">大自然最濃縮的抗癌禮物</h3>
+            <p id="soul-lead" class="pd-lede">青花椰苗是近三十年來植物化學研究中最受矚目的發現之一。一顆小小的芽苗，蘊藏著超越成熟蔬菜數十倍的健康能量。</p>
+          </div>
+          <div class="pd-values-grid">
+            <div class="pd-val-card">
+              <div class="pd-val-icon">🔬</div>
+              <h4>科研背景</h4>
+              <p id="soul-sci">1997 年 Johns Hopkins 大學 Paul Talalay 博士團隊首次發現青花椰苗的蘿蔔硫素濃度遠超成熟株，此後引發全球數百篇研究跟進。</p>
+            </div>
+            <div class="pd-val-card">
+              <div class="pd-val-icon">🌱</div>
+              <h4>生長哲學</h4>
+              <p>我們在芽苗的「黃金採收期」—發芽後第 5–7 天—進行採收，此時蘿蔔硫素前驅物（glucoraphanin）濃度達到高峰。</p>
+            </div>
+            <div class="pd-val-card">
+              <div class="pd-val-icon">🎯</div>
+              <h4>目標族群</h4>
+              <p>適合重視預防醫學的現代人、癌症康復者、長期接觸有毒環境者，以及追求高效攝取植化素的健康愛好者。</p>
+            </div>
+            <div class="pd-val-card">
+              <div class="pd-val-icon">💡</div>
+              <h4>最佳食用方式</h4>
+              <p>建議生食，避免加熱超過 60°C 以保留黑芥子酶活性，搭配少量芥末可增加蘿蔔硫素轉化率 40%。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. 營養成份 -->
+      <div class="pd-panel" data-panel="nutrition">
+        <div class="pd-nutrition-layout">
+          <div class="pd-nutr-chart">
+            <h3>每份 100g 主要營養素</h3>
+            <div class="nutr-bars" id="nutrBars">
+              <!-- JS renders -->
+            </div>
+          </div>
+          <div class="pd-nutr-facts">
+            <div class="nutr-fact-card" id="nutrFacts">
+              <!-- JS renders -->
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. 食譜建議 -->
+      <div class="pd-panel" data-panel="recipe">
+        <div class="pd-recipes" id="pdRecipes">
+          <!-- JS renders -->
+        </div>
+      </div>
+
+      <!-- 4. 立即購買 -->
+      <div class="pd-panel" data-panel="shop">
+        <div class="pd-shop-layout">
+          <div class="pd-shop-hero">
+            <div class="pd-shop-emoji" id="shopEmoji">🥦</div>
+            <div>
+              <h3 id="shopName">青花椰苗 — 新鮮採購</h3>
+              <p class="pd-shop-sub">每週鮮採，冷藏直送，保留最完整的蘿蔔硫素活性。</p>
+              <div class="pd-shop-options">
+                <div class="shop-opt active">
+                  <span>單次購買</span>
+                  <span class="shop-price" id="shopPrice">NT$280</span>
+                  <span class="shop-unit">/ 盒 (100g)</span>
+                </div>
+                <div class="shop-opt">
+                  <span>每週訂閱</span>
+                  <span class="shop-price" id="shopPriceSub">NT$252</span>
+                  <span class="shop-unit">/ 盒 (享 10% 折扣)</span>
+                </div>
+              </div>
+              <div class="shop-qty">
+                <button class="qty-btn" id="qtyMinus">−</button>
+                <span class="qty-num" id="qtyNum">1</span>
+                <button class="qty-btn" id="qtyPlus">+</button>
+              </div>
+              <button class="btn btn-primary btn-lg">加入購物車</button>
+            </div>
+          </div>
+          <div class="pd-guarantees">
+            <div class="guarantee-item"><span>🌿</span> SGS 每批次農藥殘留檢驗</div>
+            <div class="guarantee-item"><span>❄️</span> 採收 2 小時內冷鏈配送</div>
+            <div class="guarantee-item"><span>📦</span> 環保可回收包裝</div>
+            <div class="guarantee-item"><span>🔄</span> 品質不滿意全額退款</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. 種植技術 -->
+      <div class="pd-panel" data-panel="tech">
+        <div class="pd-tech-layout">
+          <div class="pd-tech-intro">
+            <h3>從種子到收成：14 個科學步驟</h3>
+            <p>我們的種植流程獲得台灣農委會有機驗證，每個環節均有數位記錄可供查詢。</p>
+          </div>
+          <div class="tech-timeline">
+            <div class="tl-item"><div class="tl-day">Day 0</div><div class="tl-content"><h4>種子篩選</h4><p>以高精度篩網去除不良種子，萌芽率≥98%</p></div></div>
+            <div class="tl-item"><div class="tl-day">Day 1</div><div class="tl-content"><h4>礦泉水浸種</h4><p>18°C 礦泉水浸泡 8 小時，啟動發芽程序</p></div></div>
+            <div class="tl-item"><div class="tl-day">Day 2</div><div class="tl-content"><h4>播種入盤</h4><p>均勻播種於有機椰纖培育盤，密度精確控制</p></div></div>
+            <div class="tl-item"><div class="tl-day">Day 3-4</div><div class="tl-content"><h4>黑暗催芽</h4><p>20-22°C 暗培養，促進下胚軸均勻伸長</p></div></div>
+            <div class="tl-item"><div class="tl-day">Day 5-6</div><div class="tl-content"><h4>光照培育</h4><p>LED 全光譜照射 16 小時/天，誘發葉綠素生成</p></div></div>
+            <div class="tl-item"><div class="tl-day">Day 7</div><div class="tl-content"><h4>品質檢驗與採收</h4><p>人工目視 + 影像 AI 雙重把關，確認後即時採收出貨</p></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. 環境控制 -->
+      <div class="pd-panel" data-panel="env">
+        <div class="pd-env-layout">
+          <div class="env-intro">
+            <h3>植物工廠環境參數</h3>
+            <p>每 15 分鐘自動記錄一次，數據保存 5 年，消費者可掃碼查詢任一批次的完整生長記錄。</p>
+          </div>
+          <div class="env-params-grid">
+            <div class="env-card">
+              <div class="env-icon">🌡️</div>
+              <div class="env-label">溫度</div>
+              <div class="env-value">20–22°C</div>
+              <div class="env-bar"><div class="env-fill" style="width:68%"></div></div>
+              <div class="env-note">±0.5°C 精準控制</div>
+            </div>
+            <div class="env-card">
+              <div class="env-icon">💧</div>
+              <div class="env-label">相對濕度</div>
+              <div class="env-value">75–85%</div>
+              <div class="env-bar"><div class="env-fill" style="width:80%"></div></div>
+              <div class="env-note">防止乾燥與過濕</div>
+            </div>
+            <div class="env-card">
+              <div class="env-icon">☀️</div>
+              <div class="env-label">光照強度</div>
+              <div class="env-value">200 μmol/m²s</div>
+              <div class="env-bar"><div class="env-fill" style="width:55%"></div></div>
+              <div class="env-note">紅藍光 7:3 配比</div>
+            </div>
+            <div class="env-card">
+              <div class="env-icon">💨</div>
+              <div class="env-label">CO₂ 濃度</div>
+              <div class="env-value">800–1000 ppm</div>
+              <div class="env-bar"><div class="env-fill" style="width:72%"></div></div>
+              <div class="env-note">促進光合效率</div>
+            </div>
+            <div class="env-card">
+              <div class="env-icon">⚗️</div>
+              <div class="env-label">水質 EC 值</div>
+              <div class="env-value">0.8–1.2 mS/cm</div>
+              <div class="env-bar"><div class="env-fill" style="width:40%"></div></div>
+              <div class="env-note">低礦化度純淨水</div>
+            </div>
+            <div class="env-card">
+              <div class="env-icon">🔬</div>
+              <div class="env-label">pH 值</div>
+              <div class="env-value">6.0–6.5</div>
+              <div class="env-bar"><div class="env-fill" style="width:60%"></div></div>
+              <div class="env-note">最佳養分吸收區間</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. 研究文獻 -->
+      <div class="pd-panel" data-panel="research">
+        <div class="pd-research" id="pdResearch">
+          <!-- JS renders -->
+        </div>
+      </div>
+
+      <!-- 8. 社群精選 -->
+      <div class="pd-panel" data-panel="social">
+        <div class="pd-social-layout">
+          <div class="social-header">
+            <h3>社群分享精選</h3>
+            <p>真實用戶的使用心得與料理創意，每週更新。</p>
+          </div>
+          <div class="social-mosaic">
+            <div class="sm-post">
+              <div class="sm-emoji">📸</div>
+              <p class="sm-text">「連續喝了 3 個月的青花椰苗冷壓汁，健檢指數明顯改善，醫生都問我做了什麼！」</p>
+              <p class="sm-author">— 陳 O 芳，45歲，台北</p>
+              <div class="sm-tags"><span>#植物工廠</span><span>#健康改變</span></div>
+            </div>
+            <div class="sm-post">
+              <div class="sm-emoji">🥗</div>
+              <p class="sm-text">「每天早餐的酪梨吐司上放一把，小孩也愛吃，不苦不澀，口感超好。」</p>
+              <p class="sm-author">— Lin Chiao，36歲，新竹</p>
+              <div class="sm-tags"><span>#芽苗菜食譜</span><span>#親子健康</span></div>
+            </div>
+            <div class="sm-post">
+              <div class="sm-emoji">🔬</div>
+              <p class="sm-text">「身為腫瘤科護理師，我每天都在推薦病人吃青花椰苗。能有這麼透明的溯源系統真的太重要了。」</p>
+              <p class="sm-author">— 醫護工作者 Mei</p>
+              <div class="sm-tags"><span>#醫護推薦</span><span>#科學飲食</span></div>
+            </div>
+            <div class="sm-post">
+              <div class="sm-emoji">🏃</div>
+              <p class="sm-text">「馬拉松訓練期間當作恢復食物，抗炎效果讓我的肌肉痠痛天數從 3 天縮短到 1 天。」</p>
+              <p class="sm-author">— 跑者 Darren，29歲</p>
+              <div class="sm-tags"><span>#運動恢復</span><span>#植化素</span></div>
+            </div>
+          </div>
+          <div class="social-follow">
+            <p>加入我們的社群，分享您的健康日常</p>
+            <div class="follow-btns">
+              <a href="#" class="follow-btn">📷 @plantfactory.tw</a>
+              <a href="#" class="follow-btn">📘 Facebook 粉絲頁</a>
+              <a href="#" class="follow-btn">💬 LINE 官方帳號</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ NUTRITION ═══════════════════════════ -->
+  <section class="nutrition" id="nutrition">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">營養成份</span>
+        <h2>超級食物的科學實證</h2>
+        <p>芽苗菜的營養濃度遠超成熟蔬菜，是大自然最濃縮的健康禮物。</p>
+      </div>
+      <div class="nutrition-layout">
+        <div class="nutrition-chart reveal">
+          <p class="chart-title">青花椰苗 vs 成熟花椰菜（每 100g）</p>
+          <div class="chart-bars">
+            <div class="bar-row"><span class="bar-label">蘿蔔硫素</span><div class="bar-track"><div class="bar sprout" style="--w:96%"><span>50倍↑</span></div></div></div>
+            <div class="bar-row"><span class="bar-label">維生素C</span><div class="bar-track"><div class="bar sprout" style="--w:72%"><span>51mg</span></div><div class="bar mature" style="--w:52%"><span>40mg</span></div></div></div>
+            <div class="bar-row"><span class="bar-label">葉酸</span><div class="bar-track"><div class="bar sprout" style="--w:84%"><span>3倍↑</span></div><div class="bar mature" style="--w:28%"></div></div></div>
+            <div class="bar-row"><span class="bar-label">鈣質</span><div class="bar-track"><div class="bar sprout" style="--w:64%"><span>2倍↑</span></div><div class="bar mature" style="--w:34%"></div></div></div>
+          </div>
+          <div class="chart-legend">
+            <span class="legend sprout-legend">■ 芽苗菜</span>
+            <span class="legend mature-legend">■ 成熟蔬菜</span>
+          </div>
+        </div>
+        <div class="nutrition-benefits reveal">
+          <div class="benefit-card"><div class="benefit-icon">💪</div><div><h4>增強免疫力</h4><p>豐富的維生素 C、E 與鋅，全面提升免疫防禦系統。</p></div></div>
+          <div class="benefit-card"><div class="benefit-icon">🧬</div><div><h4>抗氧化防癌</h4><p>蘿蔔硫素激活體內解毒酵素，有效清除致癌自由基。</p></div></div>
+          <div class="benefit-card"><div class="benefit-icon">🫀</div><div><h4>護心血管</h4><p>Omega-3 與蘆丁協同作用，降低心血管疾病風險。</p></div></div>
+          <div class="benefit-card"><div class="benefit-icon">🧠</div><div><h4>促進腦健康</h4><p>葉酸、維生素 K 支持神經系統，增強記憶與認知功能。</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ RECIPES ═══════════════════════════ -->
+  <section class="recipes" id="recipes">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">食譜靈感</span>
+        <h2>把健康吃進日常</h2>
+        <p>簡單幾步，讓芽苗菜成為您餐桌上最美味的健康角色。</p>
+      </div>
+      <div class="recipes-grid">
+        <div class="recipe-card reveal"><div class="recipe-img">🥗</div><div class="recipe-body"><div class="recipe-meta"><span>⏱ 10 分鐘</span><span>⭐ 簡單</span></div><h3>青花椰苗鮮蝦沙拉</h3><p>以青花椰苗為基底，搭配鮮蝦、酪梨與柚子醬汁，清爽酸甜，營養滿分。</p><div class="ingredients"><span>青花椰苗</span><span>鮮蝦</span><span>酪梨</span><span>柚子醬</span></div></div></div>
+        <div class="recipe-card reveal"><div class="recipe-img">🥪</div><div class="recipe-body"><div class="recipe-meta"><span>⏱ 5 分鐘</span><span>⭐ 簡單</span></div><h3>向日葵芽全麥三明治</h3><p>向日葵芽的清脆口感與全麥麵包完美結合，搭配酪梨醬，理想的健康早餐。</p><div class="ingredients"><span>向日葵芽</span><span>全麥麵包</span><span>酪梨醬</span><span>番茄</span></div></div></div>
+        <div class="recipe-card reveal"><div class="recipe-img">🍜</div><div class="recipe-body"><div class="recipe-meta"><span>⏱ 15 分鐘</span><span>⭐⭐ 中等</span></div><h3>豌豆苗清炒義大利麵</h3><p>豌豆苗的甜嫩讓家常義大利麵升級，橄欖油與蒜香讓風味更加豐富迷人。</p><div class="ingredients"><span>豌豆苗</span><span>義大利麵</span><span>蒜頭</span><span>橄欖油</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ TECHNOLOGY ═══════════════════════════ -->
+  <section class="technology" id="technology">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">種植技術</span>
+        <h2>科技守護每一顆種子</h2>
+      </div>
+      <div class="tech-steps">
+        <div class="tech-step reveal"><div class="step-num">01</div><div class="step-body"><h3>精選有機種子</h3><p>嚴格篩選有機認證種子，確保源頭純淨，品種穩定可溯源。</p></div></div>
+        <div class="tech-step reveal"><div class="step-num">02</div><div class="step-body"><h3>AI 環境控制</h3><p>人工智慧 24 小時監控溫濕度、CO₂ 與光照強度，誤差小於 0.5%。</p></div></div>
+        <div class="tech-step reveal"><div class="step-num">03</div><div class="step-body"><h3>礦泉水循環系統</h3><p>封閉式循環，礦泉水灌溉，零農藥、零重金屬殘留，純淨有保障。</p></div></div>
+        <div class="tech-step reveal"><div class="step-num">04</div><div class="step-body"><h3>全程冷鏈配送</h3><p>採收後 2 小時內包裝出庫，冷藏直送到府，保留最大營養與鮮度。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ RESEARCH ═══════════════════════════ -->
+  <section class="research" id="research">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">研究文獻</span>
+        <h2>科學佐證，不是行銷話術</h2>
+        <p>我們的每項健康主張，都有嚴謹的學術研究支持。</p>
+      </div>
+      <div class="research-grid">
+        <article class="research-card reveal"><div class="research-institution">🏛️ Johns Hopkins University</div><h3>青花椰苗的化學預防機制</h3><p class="research-abstract">研究發現青花椰苗中的蘿蔔硫素可有效誘導第二型解毒酵素，抑制化學致癌物，化學預防活性遠超成熟花椰菜。</p><div class="research-footer"><span class="research-cite">Cancer Research, 2017</span><a href="#" class="research-link">閱讀原文 →</a></div></article>
+        <article class="research-card reveal"><div class="research-institution">🏛️ 台灣大學農業化學系</div><h3>芽苗菜抗氧化活性系統研究</h3><p class="research-abstract">針對十種台灣常見芽苗菜進行系統性分析，芽苗菜的總抗氧化能力平均為成熟蔬菜的 3–5 倍，青花椰苗最顯著。</p><div class="research-footer"><span class="research-cite">台灣農業研究期刊, 2021</span><a href="#" class="research-link">閱讀原文 →</a></div></article>
+        <article class="research-card reveal"><div class="research-institution">🏛️ Stanford Medicine</div><h3>蘿蔔硫素的神經保護潛力</h3><p class="research-abstract">臨床試驗表明規律攝取蘿蔔硫素有助改善自閉症譜系相關行為，並對阿茲海默症具有神經保護潛力。</p><div class="research-footer"><span class="research-cite">PNAS, 2020</span><a href="#" class="research-link">閱讀原文 →</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ SHOP ═══════════════════════════ -->
+  <section class="shop" id="shop">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">線上選購</span>
+        <h2>訂閱新鮮，直送到府</h2>
+        <p>選擇最適合您的方案，每週享受新鮮健康的芽苗菜。</p>
+      </div>
+      <div class="plans-grid">
+        <div class="plan-card reveal">
+          <div class="plan-top"><h3>健康入門</h3><p>適合初次體驗者</p><div class="plan-price"><span class="plan-amount">NT$580</span><span class="plan-period">/ 月</span></div></div>
+          <ul class="plan-features"><li><span class="check">✓</span> 每週 1 盒（約 200g）</li><li><span class="check">✓</span> 隨機 2 種芽苗菜</li><li><span class="check">✓</span> 冷藏直送</li><li><span class="check">✓</span> 食譜電子書</li></ul>
+          <a href="#" class="btn btn-outline btn-block">立即訂閱</a>
+        </div>
+        <div class="plan-card featured reveal">
+          <div class="plan-badge">最受歡迎</div>
+          <div class="plan-top"><h3>活力全餐</h3><p>最受歡迎的選擇</p><div class="plan-price"><span class="plan-amount">NT$980</span><span class="plan-period">/ 月</span></div></div>
+          <ul class="plan-features"><li><span class="check">✓</span> 每週 2 盒（約 400g）</li><li><span class="check">✓</span> 自選 4 種芽苗菜</li><li><span class="check">✓</span> 冷藏直送免運費</li><li><span class="check">✓</span> 食譜書 + 營養師諮詢</li><li><span class="check">✓</span> 會員點數回饋 5%</li></ul>
+          <a href="#" class="btn btn-primary btn-block">立即訂閱</a>
+        </div>
+        <div class="plan-card reveal">
+          <div class="plan-top"><h3>家庭養生</h3><p>全家人的健康選擇</p><div class="plan-price"><span class="plan-amount">NT$1,580</span><span class="plan-period">/ 月</span></div></div>
+          <ul class="plan-features"><li><span class="check">✓</span> 每週 4 盒（約 800g）</li><li><span class="check">✓</span> 自選 6 種芽苗菜</li><li><span class="check">✓</span> 冷藏直送免運費</li><li><span class="check">✓</span> 全套食譜 + 月度營養報告</li><li><span class="check">✓</span> 會員點數回饋 10%</li><li><span class="check">✓</span> 工廠參觀邀請</li></ul>
+          <a href="#" class="btn btn-outline btn-block">立即訂閱</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg width="20" height="20" viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"/><path d="M14 6 C14 6 8 10 8 16 C8 19.3 10.7 22 14 22 C17.3 22 20 19.3 20 16 C20 10 14 6 14 6Z" fill="currentColor" opacity=".4"/><path d="M14 8 L14 22" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+            綠源植物工廠
+          </div>
+          <p>科技種植，純淨生活。用最先進的農業科技，為您的健康把關。</p>
+          <div class="footer-certs"><span>🏆 有機認證</span><span>🔬 SGS 檢驗</span><span>🌿 無農藥</span></div>
+        </div>
+        <div class="footer-col"><h4>快速導覽</h4><ul><li><a href="#about">品牌理念</a></li><li><a href="#products">芽苗菜</a></li><li><a href="#nutrition">營養成份</a></li><li><a href="#research">研究文獻</a></li></ul></div>
+        <div class="footer-col"><h4>客戶服務</h4><ul><li><a href="#">訂購說明</a></li><li><a href="#">配送資訊</a></li><li><a href="#">退換貨政策</a></li><li><a href="#">常見問題</a></li></ul></div>
+        <div class="footer-col"><h4>聯絡我們</h4><p>📧 hello@plantfactory.tw</p><p>📞 02-1234-5678</p><p>📍 台北市內湖區科技園區</p></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2024 綠源植物工廠 Plant Factory. 版權所有.</p></div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
