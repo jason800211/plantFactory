@@ -206,8 +206,14 @@ window.addEventListener('scroll', () => {
 // ═══════ MOBILE MENU ═══════
 const hamburger = document.getElementById('hamburger');
 const navLinks  = document.getElementById('navLinks');
-hamburger.addEventListener('click', () => navLinks.classList.toggle('open'));
-navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+hamburger.addEventListener('click', () => {
+  const isOpen = navLinks.classList.toggle('open');
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+});
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+  navLinks.classList.remove('open');
+  document.body.style.overflow = '';
+}));
 
 // ═══════ SMOOTH SCROLL ═══════
 document.querySelectorAll('a[href^="#"]').forEach(a => {
@@ -263,11 +269,10 @@ function openDetail(key) {
 
   // Show section & activate first tab
   detailSection.style.display = 'block';
+  document.body.style.overflow = 'hidden';
+  detailSection.scrollTop = 0;
   activateTab('soul');
   renderPanel('soul', p);
-
-  // Scroll to detail
-  setTimeout(() => detailSection.scrollIntoView({ behavior: 'smooth', block: 'start' }), 50);
 }
 
 function activateTab(tab) {
@@ -361,6 +366,16 @@ document.querySelectorAll('.pd-tab').forEach(btn => {
   });
 });
 
+// Nav dropdown product links
+document.querySelectorAll('.nav-product-link').forEach(a => {
+  a.addEventListener('click', (e) => {
+    e.preventDefault();
+    navLinks.classList.remove('open');
+    document.body.style.overflow = '';
+    openDetail(a.dataset.product);
+  });
+});
+
 // Product detail buttons
 document.querySelectorAll('.pc-detail-btn').forEach(btn => {
   btn.addEventListener('click', (e) => {
@@ -377,7 +392,7 @@ document.querySelectorAll('.product-card').forEach(card => {
 // Close
 pdClose.addEventListener('click', () => {
   detailSection.style.display = 'none';
-  document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+  document.body.style.overflow = '';
 });
 
 // Qty

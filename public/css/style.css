@@ -40,7 +40,7 @@
 
 /* ── RESET ── */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;scroll-padding-top:72px}
 body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:clip;-webkit-text-size-adjust:100%}
 a{text-decoration:none;color:inherit;-webkit-tap-highlight-color:transparent}
 ul{list-style:none}
@@ -48,6 +48,7 @@ button,input,select,textarea{font-family:inherit;-webkit-tap-highlight-color:tra
 
 /* ── UTILS ── */
 .container{max-width:1160px;margin:0 auto;padding:0 2rem}
+section[id]{min-height:100vh}
 
 .section-tag{
   display:inline-block;
@@ -159,6 +160,30 @@ button,input,select,textarea{font-family:inherit;-webkit-tap-highlight-color:tra
 .why-card p{font-size:.84rem;color:var(--mid);line-height:1.75;font-weight:300}
 
 /* ═══════════════════════════════════════════════
+   SPROUTS SECTION
+   ═══════════════════════════════════════════════ */
+.sprouts{padding:7rem 0;background:var(--g50)}
+.sprouts-intro{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;margin:3rem 0 5rem}
+.sprouts-lead{font-size:1.05rem;color:var(--mid);line-height:1.9;font-weight:300}
+.sprouts-stats-row{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+.sprouts-stat{text-align:center;padding:1.5rem 1rem;background:var(--white);border-radius:var(--r);border:1px solid var(--g200)}
+.sprouts-stat-n{display:block;font-size:1.75rem;font-weight:800;color:var(--g700);letter-spacing:-.03em;line-height:1}
+.sprouts-stat-l{display:block;font-size:.74rem;color:var(--muted);line-height:1.55;margin-top:.4rem}
+.sprouts-sub{font-size:1.15rem;font-weight:700;color:var(--g800);letter-spacing:-.02em;margin-bottom:2rem}
+.sprouts-timeline{margin-bottom:5rem}
+.sprouts-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem}
+.sprouts-step{text-align:center}
+.sprouts-step-icon{font-size:2rem;margin-bottom:.6rem}
+.sprouts-step-line{height:2px;background:var(--g200);margin:0 0 .75rem;position:relative}
+.sprouts-step-line::after{content:'';position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:10px;height:10px;background:var(--g500);border-radius:50%;border:2px solid var(--g50)}
+.sprouts-step-line.last{background:transparent}
+.sprouts-step-line.last::after{display:none}
+.sprouts-step-day{font-size:.66rem;font-weight:700;color:var(--g600);letter-spacing:.08em;text-transform:uppercase;margin-bottom:.3rem}
+.sprouts-step-title{font-size:.88rem;font-weight:700;color:var(--g800);margin-bottom:.35rem}
+.sprouts-step-desc{font-size:.76rem;color:var(--muted);line-height:1.6}
+.sprouts-benefits{margin-top:1rem}
+
+/* ═══════════════════════════════════════════════
    PRODUCTS
    ═══════════════════════════════════════════════ */
 .products{padding:7rem 0;background:var(--bg)}
@@ -208,7 +233,7 @@ button,input,select,textarea{font-family:inherit;-webkit-tap-highlight-color:tra
 /* ═══════════════════════════════════════════════
    PRODUCT DETAIL
    ═══════════════════════════════════════════════ */
-.product-detail{background:var(--bg);border-top:3px solid var(--g600)}
+.product-detail{position:fixed;inset:0;z-index:1100;background:var(--bg);overflow-y:auto;overflow-x:hidden}
 .pd-header{background:var(--g800);padding:2rem 0 0;position:sticky;top:0;z-index:100}
 .pd-head-content{display:flex;align-items:center;gap:2rem;margin-bottom:1.5rem}
 .pd-close{background:none;border:none;color:rgba(255,255,255,.7);font-size:.84rem;cursor:pointer;font-family:var(--font);font-weight:500;letter-spacing:.05em;padding:.4rem 0;transition:color var(--ease)}
@@ -577,7 +602,10 @@ button,input,select,textarea{font-family:inherit;-webkit-tap-highlight-color:tra
   .footer-grid{grid-template-columns:1fr}
   .icons-row{gap:.75rem}
   .container{padding:0 1.25rem}
-  .about,.products,.nutrition,.recipes,.technology,.research,.shop,.community{padding:4.5rem 0}
+  .about,.sprouts,.products,.nutrition,.recipes,.technology,.research,.shop,.community{padding:4.5rem 0}
+  .sprouts-intro{grid-template-columns:1fr;gap:2rem}
+  .sprouts-steps{grid-template-columns:repeat(3,1fr);gap:1.5rem}
+  .sprouts-step-line.last::after{display:flex}
   .pd-values-grid{grid-template-columns:1fr}
   .pd-shop-hero{-webkit-flex-direction:column;flex-direction:column}
   /* hide sidebar on mobile, social links are in community section */
