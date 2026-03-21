@@ -208,10 +208,12 @@ const hamburger = document.getElementById('hamburger');
 const navLinks  = document.getElementById('navLinks');
 hamburger.addEventListener('click', () => {
   const isOpen = navLinks.classList.toggle('open');
+  navbar.classList.toggle('menu-open', isOpen);
   document.body.style.overflow = isOpen ? 'hidden' : '';
 });
 navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
   navLinks.classList.remove('open');
+  navbar.classList.remove('menu-open');
   document.body.style.overflow = '';
 }));
 

@@ -86,6 +86,7 @@ section[id]{min-height:100vh}
    ═══════════════════════════════════════════════ */
 .navbar{position:fixed;inset:0 0 auto;z-index:1000;padding:1.2rem 0;transition:background var(--ease),box-shadow var(--ease),padding var(--ease)}
 .navbar.scrolled{background:rgba(255,255,255,.96);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--rule);padding:.75rem 0}
+.navbar.menu-open{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:transparent!important;box-shadow:none!important}
 .nav-container{max-width:1160px;margin:0 auto;padding:0 2rem;display:flex;align-items:center;justify-content:space-between}
 .nav-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em;color:rgba(255,255,255,.95)}
 .navbar.scrolled .nav-logo{color:var(--g800)}
