@@ -11,7 +11,9 @@
       "Bash(ping:*)",
       "Bash(netstat -ano)",
       "Bash(findstr \":3000\")",
-      "WebFetch(domain:www.happyfarmer.com.tw)"
+      "WebFetch(domain:www.happyfarmer.com.tw)",
+      "mcp__plugin_figma_figma__get_screenshot",
+      "Bash(npm run:*)"
     ]
   }
 }

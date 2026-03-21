@@ -397,6 +397,22 @@ document.querySelectorAll('.shop-opt').forEach(opt => {
   });
 });
 
+// ═══════ PRODUCT FILTERS ═══════
+document.querySelectorAll('.filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const filter = btn.dataset.filter;
+    document.querySelectorAll('.product-card').forEach(card => {
+      if (filter === 'all' || card.dataset.filter.includes(filter)) {
+        card.classList.remove('hidden');
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+  });
+});
+
 // ═══════ HERO LETTUCE — ORGANIC VEIN WIREFRAME ═══════
 (() => {
   const canvas = document.getElementById('heroLettuceCanvas');
